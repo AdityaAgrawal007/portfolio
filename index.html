@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Agrawal · Backend developer</title>
+<meta name="claude:search" content="A personal developer portfolio built as a full-screen black-and-white manga you flip through with page-turn buttons, arrow keys or swipes. It opens with an intro speech balloon, a character file, skills, a comic-panel project index that links to detailed project pages, a certificate, experience, side quests and contact. Resembles a printed manga volume or comic book reader.">
+<meta name="description" content="Aditya Agrawal, CS student at VIT Pune building backend systems: a distributed rate limiter for Spring Boot, a RAG insurance-claim auditor and a full-stack client platform. Presented in manga format.">
+<link rel="preload" href="assets/fonts/bangers-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/patrick-hand-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" class="defs" aria-hidden="true">
+  <defs>
+    <symbol id="burst" viewBox="0 0 200 120">
+      <path d="M100 4 112 30 140 8 140 36 178 22 160 48 198 54 164 70 190 92 152 88 158 116 126 96 108 118 96 94 66 114 66 88 24 100 44 76 2 66 38 52 12 26 52 34 50 6 80 28Z"/>
+    </symbol>
+    <symbol id="tail" viewBox="0 0 40 40">
+      <path d="M4 0 C10 14 18 28 36 38 C22 30 18 18 20 0Z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="bar">
+  <a class="brand" href="#cover">Aditya<span>.dev</span></a>
+  <nav aria-label="Chapters">
+    <a href="#about">About me</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="stage" id="stage">
+  <div class="book" id="book">
+
+<!-- ===== 0 · COVER ===== -->
+<section class="pg pg-cover" id="cover" aria-label="Cover">
+  <div class="cover-tone" aria-hidden="true"></div>
+  <p class="cover-vol">Portfolio · 2026</p>
+  <h1 class="cover-title">Aditya<br>Agrawal</h1>
+  <p class="cover-sub">Backend developer · Pune, India</p>
+  <p class="cover-foot"><span>Next page</span><svg aria-hidden="true"><use href="#arrow"/></svg></p>
+</section>
+
+<!-- ===== 1 · INTRO ===== -->
+<section class="pg pg-intro" id="intro" aria-label="Introduction">
+  <img class="intro-art" src="assets/art/protagonist.webp" alt="Ink drawing of Aditya on a grassy hill above the city, hoodie blowing in the wind, a laptop under one arm">
+  <div class="balloon intro-balloon">
+    <p>I'm a third-year Computer Science (Software Engineering) student with hands-on experience building backend systems and GenAI applications using Java, Spring Boot and Python.</p>
+    <p>I combine systems-level thinking (C++, Linux) with modern cloud and AI tooling.</p>
+    <svg class="tail tail-r" aria-hidden="true"><use href="#tail"/></svg>
+  </div>
+  <p class="folio">1</p>
+</section>
+
+<!-- ===== 2 · ABOUT ===== -->
+<section class="pg pg-about" id="about" aria-label="About me">
+  <h2 class="pg-title"><span>Background</span>About me</h2>
+  <div class="flashback">
+    <figure class="fb fb-1">
+      <img src="assets/art/fb-first-sword.webp" alt="A boy kneels in a sunlit barn, raising a wooden sword">
+      <figcaption>2024: Joined VIT Pune for a B.Tech in Computer Science and Engineering.</figcaption>
+    </figure>
+    <figure class="fb fb-2">
+      <img src="assets/art/fb-first-defeat.webp" alt="A boy on his knees in a muddy training yard, broken wooden swords beside him">
+      <figcaption>2025: First production work, as an intern at Micuppa and on a client website.</figcaption>
+    </figure>
+    <figure class="fb fb-3">
+      <img src="assets/art/fb-castle.webp" alt="A cloaked traveller walks a dirt road toward a castle on a hill">
+      <figcaption>2026: Building distributed systems and RAG pipelines. CGPA 9.10.</figcaption>
+    </figure>
+  </div>
+  <div class="panel file">
+    <dl>
+      <div><dt>Name</dt><dd>Aditya Agrawal</dd></div>
+      <div><dt>Role</dt><dd>Backend developer</dd></div>
+      <div><dt>Location</dt><dd>Pune, India</dd></div>
+      <div><dt>College</dt><dd>VIT Pune · CSE</dd></div>
+      <div><dt>Years</dt><dd class="num">2024 – 2028</dd></div>
+      <div><dt>CGPA</dt><dd class="num">9.10 / 10</dd></div>
+      <div><dt>OS</dt><dd>Arch Linux</dd></div>
+      <div><dt>Languages</dt><dd>English, Hindi, Marathi</dd></div>
+    </dl>
+  </div>
+  <p class="folio">2</p>
+</section>
+
+<!-- ===== 3 · SKILLS ===== -->
+<section class="pg pg-skills" id="skills" aria-label="Skills">
+  <h2 class="pg-title"><span>Technical</span>Skills</h2>
+  <div class="rack">
+    <figure class="wpn wpn-main">
+      <img src="assets/art/w-main.webp" alt="An ornate greatsword crackling with energy">
+      <figcaption>
+        <span class="wpn-name">Core focus: Backend systems</span>
+        <span class="wpn-note">Concurrency, distributed systems and RAG pipelines</span>
+      </figcaption>
+    </figure>
+    <figure class="wpn wpn-java">
+      <img src="assets/art/w-java.webp" alt="A longsword driven into the stones of a ruined fort">
+      <figcaption>
+        <span class="wpn-name">Java</span>
+        <span class="wpn-lvl"><span class="pips" aria-label="Mastery 4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span>Advanced</span></span>
+        <span class="wpn-note">Used in Cerberus and at Micuppa</span>
+      </figcaption>
+    </figure>
+    <figure class="wpn wpn-spring">
+      <img src="assets/art/w-spring.webp" alt="Armoured greaves cracking the paving stones">
+      <figcaption>
+        <span class="wpn-name">Spring Boot</span>
+        <span class="wpn-lvl"><span class="pips" aria-label="Mastery 4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span>Advanced</span></span>
+        <span class="wpn-note">Used in Cerberus and the RCM auditor</span>
+      </figcaption>
+    </figure>
+    <figure class="wpn wpn-docker">
+      <img src="assets/art/w-docker.webp" alt="A battered tower shield bristling with arrows">
+      <figcaption>
+        <span class="wpn-name">Docker</span>
+        <span class="wpn-lvl"><span class="pips" aria-label="Mastery 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>Intermediate</span></span>
+        <span class="wpn-note">Containerised builds and deployments</span>
+      </figcaption>
+    </figure>
+    <figure class="wpn wpn-redis">
+      <img src="assets/art/w-redis.webp" alt="A gleaming dagger cutting through the air">
+      <figcaption>
+        <span class="wpn-name">Redis</span>
+        <span class="wpn-lvl"><span class="pips" aria-label="Mastery 3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>Intermediate</span></span>
+        <span class="wpn-note">Distributed counters with atomic Lua scripts</span>
+      </figcaption>
+    </figure>
+    <figure class="wpn wpn-python">
+      <img src="assets/art/w-python.webp" alt="A whip coiled like a striking serpent">
+      <figcaption>
+        <span class="wpn-name">Python</span>
+        <span class="wpn-lvl"><span class="pips" aria-label="Mastery 4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span>Advanced</span></span>
+        <span class="wpn-note">FastAPI services, RAG pipelines, ML models</span>
+      </figcaption>
+    </figure>
+    <div class="wpn wpn-satchel tone">
+      <p class="wpn-name">Also used</p>
+      <ul class="tags"><li>SQL</li><li>JavaScript</li><li>C / C++</li><li>AWS</li><li>GCP</li><li>Linux</li><li>Git</li><li>Qdrant</li><li>ELK</li><li>Firebase</li></ul>
+    </div>
+  </div>
+  <p class="folio">3</p>
+</section>
+
+<!-- ===== 4 · PROJECTS INDEX ===== -->
+<section class="pg pg-index" id="projects" aria-label="My projects">
+  <h2 class="pg-title"><span>Selected work</span>Projects</h2>
+  <div class="index-grid">
+    <a class="cell cell-a" href="#p-cerberus">
+      <img src="assets/art/cerberus.webp" alt="" class="cell-art">
+      <span class="caption">
+        <span class="cap-title">Cerberus</span>
+        <span class="cap-text">A distributed rate-limiting library for Spring Boot APIs.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cell-b" href="#p-rcm">
+      <img src="assets/art/rcm.webp" alt="" class="cell-art">
+      <span class="caption">
+        <span class="cap-title">RCM Denial Intelligence Layer</span>
+        <span class="cap-text">A RAG system that audits health insurance claims for denial risk before submission.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cell-c" href="#p-client">
+      <img src="assets/art/client-site.webp" alt="" class="cell-art">
+      <span class="caption">
+        <span class="cap-title">Client website</span>
+        <span class="cap-text">A production website built for a real client, with Google sign-in, an admin panel and AI dish diagnosis.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+  </div>
+  <p class="folio">4</p>
+</section>
+
+<!-- ===== 5 · CERBERUS ===== -->
+<section class="pg pg-proj" id="p-cerberus" aria-label="Chapter 1: Cerberus">
+  <div class="proj-head">
+    <img src="assets/art/cerberus.webp" alt="Ink drawing of a three-headed wolf guarding a stone gate" class="proj-art" style="object-position: 50% 22%">
+    <div class="ch-card"><p class="ch-no">Project 1 · 2026</p><h2>Cerberus</h2><p>Rate limiter library for Spring Boot</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A Java library that limits how many requests each client can make to a Spring Boot API. Limits stay accurate when the API runs on multiple servers.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>Two limiting algorithms, Fixed Window and Token Bucket.</li>
+        <li>Shared counters in Redis, updated by atomic Lua scripts to prevent over-admission across servers.</li>
+        <li>A thread-safe in-memory mode (<code>ConcurrentHashMap.compute</code>) for single-server deployments.</li>
+        <li>JMH benchmarks and a 1,000-run concurrency stress test.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">13.9M</b>requests checked per second (in memory, 50 threads)</p>
+        <p><b class="num">3.6µs</b>average check in memory, <span class="num">0.75ms</span> with Redis</p>
+        <p><b class="num">0</b>over-limit requests in 1,000 concurrent runs</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Redis</li><li>Lua</li><li>Maven</li><li>JUnit</li><li>JMH</li><li>Docker</li><li>JitPack</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/java-Rate-Limiter" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">5</p>
+</section>
+
+<!-- ===== 6 · RCM ===== -->
+<section class="pg pg-proj" id="p-rcm" aria-label="Chapter 2: RCM Denial Intelligence Layer">
+  <div class="proj-head">
+    <img src="assets/art/rcm.webp" alt="Ink drawing of a detective studying a document through a magnifying glass" class="proj-art" style="object-position: 50% 30%">
+    <div class="ch-card"><p class="ch-no">Project 2 · 2025</p><h2>RCM Denial Intelligence Layer</h2><p>RAG-based insurance claim auditor</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>An audit tool for hospital billing teams. Before a claim is submitted, it identifies grounds on which the insurer may reject it and cites the policy clause for each.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>A RAG pipeline over two document sets: ICMR treatment guidelines and policies from 16 insurers, including Star Health and ICICI Lombard.</li>
+        <li>Query routing to the relevant document set, insurer filtering in Qdrant, BGE-M3 embeddings and cross-encoder reranking.</li>
+        <li>An adversarial prompt in which the LLM argues for rejection and produces an audit report citing the source file and clause for each flag.</li>
+        <li>An evaluation harness measuring retrieval Recall@5 and Precision@5.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">16</b>insurers' policy documents indexed</p>
+        <p><b class="num">100</b>benchmark queries for retrieval testing</p>
+        <p><b class="num">5</b>ICMR guideline categories covered</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>Python</li><li>FastAPI</li><li>Qdrant</li><li>sentence-transformers</li><li>Gemini 2.5 Flash</li><li>React</li><li>Spring Boot</li><li>Vercel</li><li>Railway</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/project_Aesculapius" rel="noopener">Backend repo</a>
+      <a class="btn btn-ghost" href="https://github.com/AdityaAgrawal007/project_Aesculapius_frontend" rel="noopener">Frontend repo</a>
+    </div>
+  </div>
+  <p class="folio">6</p>
+</section>
+
+<!-- ===== 7 · CLIENT WEBSITE ===== -->
+<section class="pg pg-proj" id="p-client" aria-label="Project 3: Client website">
+  <div class="proj-head">
+    <img src="assets/art/client-site.webp" alt="Ink drawing of a steaming bowl of ramen with chopsticks lifting noodles" class="proj-art" style="object-position: 50% 45%">
+    <div class="ch-card"><p class="ch-no">Project 3 · 2025</p><h2>Client website</h2><p>Built for a real client</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A production website built for a real client that runs cooking classes. Students browse classes and recipes, sign in with Google and receive AI feedback on failed dishes. Live on the client's own domain.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>End-to-end delivery, from requirements gathering with the client to deployment on Vercel.</li>
+        <li>Google sign-in with NextAuth, student and admin roles, and an admin panel for recipes, classes, reviews and settings on Supabase Postgres.</li>
+        <li>Dish diagnosis: Gemini Vision analyses a photo of a failed dish and identifies the cause. A meal planner filters by diet, budget and region.</li>
+        <li>Anonymous analytics for feature usage and sign-ups.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">200+</b>active users</p>
+        <p><b>Live</b>in production on the client's domain</p>
+        <p><b>End-to-end</b>from requirements to production</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>Next.js</li><li>NextAuth</li><li>Supabase Postgres</li><li>Gemini 1.5 Flash</li><li>Vercel</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="#more-projects">More projects</a>
+    </div>
+  </div>
+  <p class="folio">7</p>
+</section>
+
+<!-- ===== CATALOG 1 ===== -->
+<section class="pg pg-cat" id="more-projects" aria-label="More projects">
+  <h2 class="pg-title"><span>Catalog</span>More projects</h2>
+  <div class="cat-grid cat-7">
+    <a class="cell cat-cell" href="#p-hydra">
+      <img src="assets/art/proj/hydra.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">Hydra</span>
+        <span class="cap-text">A Dynamo-style distributed key-value store in Java.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cat-cell" href="#p-tailorcv">
+      <img src="assets/art/proj/tailorcv.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">TailorCV</span>
+        <span class="cap-text">Generates a resume tailored to each job description.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cat-cell" href="#p-medguard">
+      <img src="assets/art/proj/medguard.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">MedGuard</span>
+        <span class="cap-text">An AI second opinion on whether prescribed medical tests are necessary.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cat-cell" href="#p-tcp-server">
+      <img src="assets/art/proj/tcp-server.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">Unix TCP server</span>
+        <span class="cap-text">A fork-per-client TCP server in C with correct child-process reaping.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cat-cell" href="#p-memory-allocator">
+      <img src="assets/art/proj/memory-allocator.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">Memory allocator</span>
+        <span class="cap-text">A heap allocator in C with splitting, coalescing and a free list.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cat-cell" href="#p-quickpark">
+      <img src="assets/art/proj/quickpark.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">QuickPark</span>
+        <span class="cap-text">A mobile app to find, book and rent out parking spaces.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cat-cell" href="#p-network-pipeline">
+      <img src="assets/art/proj/network-pipeline.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">Network performance pipeline</span>
+        <span class="cap-text">A pipeline that turns raw ping data into network incident reports.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+  </div>
+  <p class="folio">8</p>
+</section>
+<!-- ===== CATALOG 2 ===== -->
+<section class="pg pg-cat" id="more-projects-2" aria-label="More projects">
+  <h2 class="pg-title"><span>Catalog, continued</span>More projects</h2>
+  <div class="cat-grid cat-6">
+    <a class="cell cat-cell" href="#p-c-shell">
+      <img src="assets/art/proj/c-shell.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">C shell</span>
+        <span class="cap-text">A Unix-style shell written in C. Work in progress.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cat-cell" href="#p-monte-carlo">
+      <img src="assets/art/proj/monte-carlo.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">Monte Carlo ruin simulation</span>
+        <span class="cap-text">A simulation of ruin probability under repeated random bets.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cat-cell" href="#p-thread-pool">
+      <img src="assets/art/proj/thread-pool.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">Thread pool</span>
+        <span class="cap-text">A fixed-size C++17 thread pool with futures and safe shutdown.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cat-cell" href="#p-time-capsule">
+      <img src="assets/art/proj/time-capsule.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">Time Capsule</span>
+        <span class="cap-text">A Flutter app for notes that unlock on a future date.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cat-cell" href="#p-seedling">
+      <img src="assets/art/proj/seedling.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">Plant seedling classifier</span>
+        <span class="cap-text">A CNN that identifies 12 species of plant seedlings.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cell cat-cell" href="#p-movie-finder">
+      <img src="assets/art/proj/movie-finder.webp" alt="" class="cell-art" onerror="this.hidden=true">
+      <span class="caption">
+        <span class="cap-title">Smart Movie Finder</span>
+        <span class="cap-text">Movie recommendations using TF-IDF and cosine similarity.</span>
+        <span class="cap-go">View details <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+  </div>
+  <p class="folio">9</p>
+</section>
+<!-- ===== HYDRA ===== -->
+<section class="pg pg-proj" id="p-hydra" aria-label="Project 4: Hydra">
+  <div class="proj-head">
+    <img src="assets/art/proj/hydra.webp" alt="A many-headed hydra coiled around stone treasure vaults on a stormy cliff" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 4 · 2026</p><h2>Hydra</h2><p>Distributed key-value store</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A key-value store designed to run across many nodes with no single point of failure, modelled on Amazon Dynamo and Apache Cassandra. Work in progress.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>Write-ahead log with a custom entry serializer for crash durability.</li>
+        <li>Memtable layer with a pool, manager, serializer and background cleaner.</li>
+        <li>YAML-based cluster configuration: replication factor, node addresses, timeouts.</li>
+        <li>A full design document covering consistent hashing, quorum replication and gossip-based failure detection.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">N/2−1</b>node failures tolerated by design</p>
+        <p><b class="num">3</b>JUnit test suites for the storage layer</p>
+        <p><b class="num">Javadoc</b>published on GitHub Pages</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>Java</li><li>Maven</li><li>JUnit 5</li><li>SnakeYAML</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/hydra" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">10</p>
+</section>
+<!-- ===== TAILORCV ===== -->
+<section class="pg pg-proj" id="p-tailorcv" aria-label="Project 5: TailorCV">
+  <div class="proj-head">
+    <img src="assets/art/proj/tailorcv.webp" alt="A medieval tailor fitting a parchment scroll onto a mannequin" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 5 · 2026</p><h2>TailorCV</h2><p>Job-specific resume generator</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A single-user web app that matches a job description against a personal database of skills, projects and experience, then produces a tailored resume as a PDF.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>Tokenises the job description and fuzzy-matches it against a skills database with aliases (Fuse.js).</li>
+        <li>Sends matched and missing skills with the project pool to Gemini 2.5 Flash, which selects the three most relevant projects and their bullets.</li>
+        <li>Structured output validated with Zod, shown in an editable preview, then compiled to PDF with LaTeX.</li>
+        <li>Supabase Postgres schema for skills, projects, experience and a history of resume runs.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">3</b>projects selected per job description</p>
+        <p><b class="num">5</b>bullet angles: performance, scale, architecture, correctness, leadership</p>
+        <p><b class="num">PDF</b>compiled locally with LaTeX</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Supabase Postgres</li><li>Fuse.js</li><li>Zod</li><li>Gemini 2.5 Flash</li><li>LaTeX</li><li>Tailwind CSS</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/tailorcv" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">11</p>
+</section>
+<!-- ===== MEDGUARD ===== -->
+<section class="pg pg-proj" id="p-medguard" aria-label="Project 6: MedGuard">
+  <div class="proj-head">
+    <img src="assets/art/proj/medguard.webp" alt="A plague doctor striking out remedies on a parchment list" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 6 · 2025</p><h2>MedGuard</h2><p>Second opinion on prescribed tests</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A web app where patients enter symptoms, prescriptions and recommended tests. An LLM reviews each test and explains whether it is justified.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>React frontend built with Vite and React Router.</li>
+        <li>Express and MongoDB backend for user and doctor registration and login.</li>
+        <li>A Flask service that prompts an LLM through OpenRouter to rank each test by priority and flag unnecessary ones with reasons.</li>
+        <li>Responses include sources to support each recommendation.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">3</b>priority levels: low, moderate, high</p>
+        <p><b class="num">Per test</b>reasoning for every recommendation</p>
+        <p><b class="num">2</b>user roles: patient and doctor</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>React</li><li>Vite</li><li>Express</li><li>MongoDB</li><li>Flask</li><li>OpenRouter</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/MedGaurd" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">12</p>
+</section>
+<!-- ===== UNIX TCP SERVER ===== -->
+<section class="pg pg-proj" id="p-tcp-server" aria-label="Project 7: Unix TCP server">
+  <div class="proj-head">
+    <img src="assets/art/proj/tcp-server.webp" alt="A grim reaper clearing skeletons at a castle gate as messengers ride out" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 7 · 2026</p><h2>Unix TCP server</h2><p>Concurrent server in C</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A concurrent TCP server and client in C. The server forks a child for each connection and reaps finished children with a POSIX-compliant SIGCHLD handler, so no zombie processes accumulate.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>Accept in the parent, fork per connection, with each side closing the descriptor it does not need.</li>
+        <li>SIGCHLD handler that loops on waitpid with WNOHANG and preserves errno.</li>
+        <li>A sigaction wrapper that sets SA_RESTART for slow system calls, except SIGALRM.</li>
+        <li>An addition service with explicit handling of malformed input.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">1</b>child process per client</p>
+        <p><b class="num">POSIX</b>sigaction instead of signal()</p>
+        <p><b class="num">0</b>zombie processes left behind</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>C</li><li>POSIX sockets</li><li>sigaction</li><li>GCC</li><li>Make</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/c-unix-tcp-server" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">13</p>
+</section>
+<!-- ===== MEMORY ALLOCATOR ===== -->
+<section class="pg pg-proj" id="p-memory-allocator" aria-label="Project 8: Memory allocator">
+  <div class="proj-head">
+    <img src="assets/art/proj/memory-allocator.webp" alt="A dwarf quartermaster directing workers in an underground vault" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 8 · 2026</p><h2>Memory allocator</h2><p>malloc and free from scratch</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>An implementation of malloc and free on a static 1,000-byte heap, written to understand how allocators manage memory.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>First-fit allocation with sizes rounded up to the alignment boundary.</li>
+        <li>Block splitting so leftover space becomes a separate free block.</li>
+        <li>Forward and backward coalescing on free, tracked by a previous-block status flag.</li>
+        <li>An epilogue block that marks the end of the heap without bounds checks.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">1,000</b>byte static heap</p>
+        <p><b class="num">4</b>test programs</p>
+        <p><b class="num">First-fit</b>allocation strategy</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>C</li><li>GCC</li><li>Make</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/c-memory-allocator" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">14</p>
+</section>
+<!-- ===== QUICKPARK ===== -->
+<section class="pg pg-proj" id="p-quickpark" aria-label="Project 9: QuickPark">
+  <div class="proj-head">
+    <img src="assets/art/proj/quickpark.webp" alt="A stablemaster pointing a rider to a free stall" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 9 · 2026</p><h2>QuickPark</h2><p>Parking search and booking app</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A cross-platform mobile app for finding nearby parking and booking it by the hour or day. Owners can also list unused spaces for rent.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>Screens for sign-up, login, home, space finder, booking history, profile and settings with Expo Router.</li>
+        <li>Firebase authentication.</li>
+        <li>Interactive map of available spaces using react-native-maps and device location.</li>
+        <li>Vehicle selection and hourly or daily booking for multiple vehicles.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">5</b>vehicle types supported</p>
+        <p><b class="num">3</b>platforms: Android, iOS and web</p>
+        <p><b class="num">Hourly</b>or daily booking</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Firebase</li><li>react-native-maps</li><li>NativeWind</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/quickpark" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">15</p>
+</section>
+<!-- ===== NETWORK PERFORMANCE PIPELINE ===== -->
+<section class="pg pg-proj" id="p-network-pipeline" aria-label="Project 10: Network performance pipeline">
+  <div class="proj-head">
+    <img src="assets/art/proj/network-pipeline.webp" alt="A watchman timing a chain of beacon fires across mountain towers" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 10 · 2026</p><h2>Network performance pipeline</h2><p>Latency and incident analysis</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A modular Python pipeline that probes network endpoints, builds latency distributions and detects performance incidents for diagnosis.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>A collector that runs ping probes against endpoints defined in YAML.</li>
+        <li>A parser that converts raw ping logs into structured records.</li>
+        <li>Incident detection that groups consecutive degraded probes and records duration, peak RTT and severity.</li>
+        <li>Enrichment of each incident with packet-loss rate and jitter.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">4</b>stages: collect, parse, detect, enrich</p>
+        <p><b class="num">3</b>latency states: normal, high, severe</p>
+        <p><b class="num">CSV</b>incident reports for analysis</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>Python</li><li>ping</li><li>YAML</li><li>Wireshark</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/network-performance-pipeline" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">16</p>
+</section>
+<!-- ===== C SHELL ===== -->
+<section class="pg pg-proj" id="p-c-shell" aria-label="Project 11: C shell">
+  <div class="proj-head">
+    <img src="assets/art/proj/c-shell.webp" alt="A sorcerer chanting over a glowing summoning circle" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 11 · 2026</p><h2>C shell</h2><p>Command-line shell in C</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A command-line shell built from scratch to learn how shells parse and dispatch commands.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>A read-eval-print loop with unbuffered output.</li>
+        <li>An in-place tokenizer that splits the command from its arguments.</li>
+        <li>A built-in command table that dispatches through function pointers.</li>
+        <li>Built-in commands for printing text and identifying commands.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">REPL</b>read, parse, execute loop</p>
+        <p><b class="num">2</b>built-in commands so far</p>
+        <p><b class="num">C</b>no external libraries</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>C</li><li>GCC</li><li>Make</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/c-shell" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">17</p>
+</section>
+<!-- ===== MONTE CARLO RUIN SIMULATION ===== -->
+<section class="pg pg-proj" id="p-monte-carlo" aria-label="Project 12: Monte Carlo ruin simulation">
+  <div class="proj-head">
+    <img src="assets/art/proj/monte-carlo.webp" alt="A gambler throwing dice against Death in a tavern of skeletons" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 12 · 2025</p><h2>Monte Carlo ruin simulation</h2><p>Stochastic process study</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A C++ Monte Carlo simulation of a betting process with an absorbing failure state, used to study path dependence, ruin probability and survivorship bias.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>Simulator using std::mt19937 and a Bernoulli distribution: +5 on success, −6 on failure, p = 0.51.</li>
+        <li>Each path runs until capital reaches zero or 1,000 rounds pass.</li>
+        <li>Results for every path written to CSV.</li>
+        <li>Python and matplotlib analysis of ruin fraction, survival time, final capital and cumulative ruin.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">10,000</b>simulated paths</p>
+        <p><b class="num">98.4%</b>of paths ended in ruin</p>
+        <p><b class="num">1,000</b>round time horizon</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>C++</li><li>Python</li><li>matplotlib</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/cpp-monte-carlo-stochastic-ruin-simulation" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">18</p>
+</section>
+<!-- ===== THREAD POOL ===== -->
+<section class="pg pg-proj" id="p-thread-pool" aria-label="Project 13: Thread pool">
+  <div class="proj-head">
+    <img src="assets/art/proj/thread-pool.webp" alt="A foreman ringing a bell over a guild forge of blacksmiths" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 13 · 2025</p><h2>Thread pool</h2><p>C++17 concurrency library</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A minimal thread pool that runs submitted tasks on a fixed set of worker threads, returning results through futures.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>submit() wraps each task in a packaged task and returns a future.</li>
+        <li>Workers sleep on a condition variable, with no busy-waiting.</li>
+        <li>RAII shutdown that drains active work before the pool is destroyed.</li>
+        <li>Exceptions thrown inside tasks are propagated to the caller.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">5</b>test programs, including a stress test</p>
+        <p><b class="num">0</b>busy-wait loops</p>
+        <p><b class="num">C++17</b>standard library only</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>C++17</li><li>std::thread</li><li>std::future</li><li>Make</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/cpp-thread-pool" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">19</p>
+</section>
+<!-- ===== TIME CAPSULE ===== -->
+<section class="pg pg-proj" id="p-time-capsule" aria-label="Project 14: Time Capsule">
+  <div class="proj-head">
+    <img src="assets/art/proj/time-capsule.webp" alt="A hooded figure burying a sealed chest beneath an ancient tree" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 14 · 2025</p><h2>Time Capsule</h2><p>Messages to your future self</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A mobile app where users write notes or record voice messages and lock them until a chosen date.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>Text and voice capsules locked until a set date, with a countdown.</li>
+        <li>Unlock notifications and offline-first local storage.</li>
+        <li>Login and sign-up screens designed in Figma.</li>
+        <li>Express and TypeScript backend with PostgreSQL.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">2</b>capsule types: text and voice</p>
+        <p><b class="num">6</b>Flutter targets, mobile and desktop</p>
+        <p><b class="num">Offline</b>first local storage</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>Flutter</li><li>Dart</li><li>Express</li><li>TypeScript</li><li>PostgreSQL</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/time_capsule" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">20</p>
+</section>
+<!-- ===== PLANT SEEDLING CLASSIFIER ===== -->
+<section class="pg pg-proj" id="p-seedling" aria-label="Project 15: Plant seedling classifier">
+  <div class="proj-head">
+    <img src="assets/art/proj/seedling.webp" alt="A druid examining seedlings in clay pots in a monastery garden" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 15 · 2025</p><h2>Plant seedling classifier</h2><p>Image classification with CNNs</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A convolutional neural network that classifies images of plant seedlings by species, built for the ISA VIT chapter.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>Image preprocessing and data augmentation pipeline.</li>
+        <li>CNN trained with TensorFlow and Keras.</li>
+        <li>Hyperparameter tuning to improve accuracy.</li>
+        <li>Evaluation with accuracy, loss curves and a confusion matrix.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">95%</b>accuracy with tuned hyperparameters</p>
+        <p><b class="num">12</b>seedling species</p>
+        <p><b class="num">Aarhus</b>University public dataset</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>Python</li><li>TensorFlow</li><li>Keras</li><li>Jupyter</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/plant-seedling-classifier" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">21</p>
+</section>
+<!-- ===== SMART MOVIE FINDER ===== -->
+<section class="pg pg-proj" id="p-movie-finder" aria-label="Project 16: Smart Movie Finder">
+  <div class="proj-head">
+    <img src="assets/art/proj/movie-finder.webp" alt="A blind oracle projecting scenes from a crystal orb in a library" class="proj-art" onerror="this.hidden=true">
+    <div class="ch-card"><p class="ch-no">Project 16 · 2025</p><h2>Smart Movie Finder</h2><p>Content-based recommendations</p></div>
+  </div>
+  <div class="proj-body">
+    <div class="panel">
+      <h3 class="lbl">What it is</h3>
+      <p>A web app that recommends films from a description of what the user wants, with a mode for lesser-known titles.</p>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">What I built</h3>
+      <ul class="pts">
+        <li>Recommendation model using a TF-IDF vectorizer and cosine similarity.</li>
+        <li>&quot;Explore the Unknown&quot; mode that surfaces less popular films.</li>
+        <li>Flask service for the model and an Express and MongoDB backend for users.</li>
+        <li>Responsive React and Tailwind CSS frontend.</li>
+      </ul>
+    </div>
+    <div class="panel tone results">
+      <h3 class="lbl">Results</h3>
+      <div class="stats">
+        <p><b class="num">TF-IDF</b>with cosine similarity</p>
+        <p><b class="num">2</b>modes: standard and Explore the Unknown</p>
+        <p><b class="num">3</b>services: React, Flask, Express</p>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 class="lbl">Tech stack</h3>
+      <ul class="tags"><li>React</li><li>Tailwind CSS</li><li>Flask</li><li>scikit-learn</li><li>pandas</li><li>Express</li><li>MongoDB</li></ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://github.com/AdityaAgrawal007/smart-movie-finder" rel="noopener">GitHub repository</a>
+      <a class="btn btn-ghost" href="#more-projects">All projects</a>
+    </div>
+  </div>
+  <p class="folio">22</p>
+</section>
+<!-- ===== 8 · ARCH ===== -->
+<section class="pg pg-art" id="arch" aria-label="Bonus page: I use Arch, btw">
+  <img class="art" src="assets/art/arch-btw.webp" alt="Manga gag panel: a chainsaw-armed character lounging in an office chair beside a laptop with a penguin sticker, saying ARCH BTW">
+  <div class="panel arch-cap"><p>Daily driver: Arch Linux.</p></div>
+  <p class="folio">23</p>
+</section>
+
+<!-- ===== 9 · CERTIFICATES ===== -->
+<section class="pg pg-certs" id="certificates" aria-label="Certificates">
+  <h2 class="pg-title"><span>Credentials</span>Certificates</h2>
+  <div class="panel speed cert">
+    <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="54" fill="#fff" stroke="currentColor" stroke-width="3" stroke-dasharray="6 4"/>
+      <circle cx="60" cy="60" r="42" fill="none" stroke="currentColor" stroke-width="3"/>
+      <path d="M38 62 54 76 84 44" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="cert-body">
+      <h3>AWS Academy Graduate: Data Engineering</h3>
+      <p>Amazon Web Services · April 2026 · verified on Credly</p>
+    </div>
+  </div>
+  <div class="courses">
+    <div class="panel tone course">
+      <h3>AWS Cloud Practitioner Essentials</h3>
+      <p>Course · Amazon Web Services</p>
+    </div>
+    <div class="panel tone course">
+      <h3>AWS Solutions Architect Learning Plan</h3>
+      <p>Learning plan · Amazon Web Services</p>
+    </div>
+  </div>
+  <p class="folio">24</p>
+</section>
+
+<!-- ===== 10 · EXPERIENCE ===== -->
+<section class="pg pg-exp" id="experience" aria-label="Experience">
+  <h2 class="pg-title"><span>Work history</span>Experience</h2>
+  <div class="panel ep">
+    <h3>App Developer Intern, Micuppa</h3>
+    <p class="when">Aug – Dec 2025 · Pune</p>
+    <p>Delivered JavaScript frontend features to the production website, worked on backend Java tasks and configured the GCP project and Firebase.</p>
+    <ul class="tags"><li>JavaScript</li><li>Java</li><li>Firebase</li><li>GCP</li><li>Git</li></ul>
+  </div>
+  <div class="panel tone ep">
+    <h3>Leadership and clubs</h3>
+    <ul class="quest">
+      <li><b>I2IOC placement cell</b> HR Manager and Corporate Relations Coordinator</li>
+      <li><b>CSI</b> Web Development Coordinator</li>
+      <li><b>E-Cell</b> Sponsorship team member</li>
+      <li><b>GedIT</b> AI/ML volunteer</li>
+    </ul>
+  </div>
+  <p class="folio">25</p>
+</section>
+
+<!-- ===== 12 · CONTACT ===== -->
+<section class="pg pg-contact" id="contact" aria-label="Contact">
+  <h2 class="pg-title"><span>Get in touch</span>Contact</h2>
+  <div class="contact-grid">
+    <div class="cpanel cp-hero speed">
+      <p class="finale-title">Available for work</p>
+      <div class="balloon cp-balloon"><p>Seeking backend internships and project collaborations. LinkedIn is the fastest way to reach me.</p><svg class="tail tail-l" aria-hidden="true"><use href="#tail"/></svg></div>
+    </div>
+    <a class="cpanel cp-mail" href="mailto:adityasmagrawal@gmail.com">
+      <svg class="cp-icon" viewBox="0 0 64 48" aria-hidden="true"><rect x="3" y="3" width="58" height="42" rx="3" fill="#fff" stroke="currentColor" stroke-width="4"/><path d="M5 6 32 28 59 6" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg>
+      <span class="caption">
+        <span class="cap-title">Email</span>
+        <span class="cap-text addr">adityasmagrawal@gmail.com</span>
+        <span class="cap-go">Send an email <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cpanel cp-gh tone" href="https://github.com/AdityaAgrawal007" rel="noopener">
+      <svg class="cp-icon" viewBox="0 0 64 48" aria-hidden="true"><rect x="3" y="3" width="58" height="42" rx="3" fill="#fff" stroke="currentColor" stroke-width="4"/><path d="M14 16 24 24 14 32M30 33h18" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="caption">
+        <span class="cap-title">GitHub</span>
+        <span class="cap-text">Source code for these projects</span>
+        <span class="cap-go">View profile <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+    <a class="cpanel cp-li" href="https://www.linkedin.com/in/aditya-agrawal-71a70b316/" rel="noopener">
+      <svg class="cp-icon" viewBox="0 0 64 48" aria-hidden="true"><rect x="3" y="3" width="58" height="42" rx="3" fill="#fff" stroke="currentColor" stroke-width="4"/><circle cx="20" cy="19" r="6" fill="none" stroke="currentColor" stroke-width="4"/><path d="M10 38c2-7 18-7 20 0M38 16h16M38 25h16M38 34h10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+      <span class="caption">
+        <span class="cap-title">LinkedIn</span>
+        <span class="cap-text">Professional profile</span>
+        <span class="cap-go">Connect <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+  </div>
+  <p class="folio">26</p>
+</section>
+
+<!-- ===== 13 · BACK COVER ===== -->
+<section class="pg pg-back" id="back" aria-label="Back cover">
+  <div class="cover-tone" aria-hidden="true"></div>
+  <p class="back-big">Thank you for reading.</p>
+  <a class="btn btn-inv" href="#cover">Back to start</a>
+  <p class="back-foot"><span>Aditya Agrawal · 2026</span><span>Illustrations made with AI image tools</span></p>
+</section>
+
+  </div>
+
+  <nav class="controls" aria-label="Page controls">
+    <button type="button" class="turn turn-prev" id="prev" aria-label="Previous page"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    <p class="count" id="count" aria-live="polite">Cover</p>
+    <button type="button" class="turn turn-next" id="next" aria-label="Next page"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  </nav>
+</main>
+
+<script src="book.js"></script>
+</body>
+</html>
